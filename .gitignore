@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+
+# Training output and downloaded datasets
+outputs/
+mlruns/
+mlflow.db
+**/data/MNIST/
+**/logs/logs/
